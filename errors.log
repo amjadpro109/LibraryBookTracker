@@ -1,0 +1,6 @@
+[2026-02-23T01:53:02] OFFENDING: "9780134685991" | DuplicateISBNException: More than one book found with ISBN: 9780134685991
+[2026-02-23T01:53:02] OFFENDING: "9780134685991" | DuplicateISBNException: More than one book found with ISBN: 9780134685991
+[2026-02-23T09:46:27] OFFENDING: "9780134685991" | DuplicateISBNException: More than one book found with ISBN: 9780134685991
+[2026-02-23T09:46:27] OFFENDING: "9780134685991" | DuplicateISBNException: More than one book found with ISBN: 9780134685991
+[2026-02-23T09:55:04] OFFENDING: "Bad Book:Ali:123:2" | InvalidISBNException: ISBN must be exactly 13 digits
+[2026-02-23T09:55:04] OFFENDING: "Bad Book:Ali:123:2" | InvalidISBNException: ISBN must be exactly 13 digits
